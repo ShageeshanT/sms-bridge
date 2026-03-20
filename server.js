@@ -186,7 +186,7 @@ function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`SMS Bridge listening on port ${PORT}`);
   console.log(`OpenClaw URL: ${OPENCLAW_URL}`);
   console.log(`Twilio number: ${TWILIO_PHONE_NUMBER}`);
